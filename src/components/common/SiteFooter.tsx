@@ -77,7 +77,7 @@ const SOCIALS = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/get.up.jerry",
+    href: "https://www.instagram.com/jerry.commit",
     Icon: InstagramIcon,
   },
   {
